@@ -1,0 +1,54 @@
+name: agrifusion
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  easy_localization: ^3.0.5
+
+  # Purana package hatakar yeh naya package add kiya hai
+  translator: ^1.0.0
+
+
+  # Localization packages
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # Other packages
+  shimmer: ^3.0.0
+  shared_preferences: ^2.2.3
+  http: ^1.2.1
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  firebase_storage: ^12.1.0
+  google_fonts: ^6.2.1
+  google_translator: ^1.0.0
+  
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/agro_logo.png
+
+flutter_launcher_icons:
+  android: true  # Android ke liye icon banana hai
+  ios: true      # iOS ke liye icon banana hai
+  image_path: "assets/images/agro_logo.png"
